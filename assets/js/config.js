@@ -1,0 +1,27 @@
+/*
+ * warp11.net site settings. Change these values when the BBS moves.
+ * Refer to docs/bbs-integration.md for each value.
+ */
+window.WARP11 = {
+  // The host name of the BBS. Telnet, SSH, Gopher, Gemini and finger use it.
+  host: "bbs.warp11.net",
+
+  // The ports. Leave a port at its usual value (23, 22) to keep it out of the commands.
+  telnetPort: 23,
+  sshPort: 22,
+
+  // The dial-in number of the modem lines, as callers dial it. null shows "Number to be announced".
+  dial: null,
+
+  // The HTTP API of the BBS ([http] in bbs.conf). Its "cors" setting must be this site's origin.
+  api: "https://bbs.warp11.net/api/v1",
+
+  // The web terminal of the BBS. null hides the web terminal buttons.
+  terminal: "https://bbs.warp11.net/terminal",
+
+  // The status panel asks the API again after this number of seconds.
+  refreshSeconds: 60,
+
+  // The status panel stops a request that takes longer than this number of seconds.
+  timeoutSeconds: 8
+};

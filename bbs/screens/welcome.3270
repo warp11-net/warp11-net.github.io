@@ -1,0 +1,10 @@
+{bright}{yellow}WELCOME ABOARD, @USER@
+{normal}{yellow}========== {normal}{pink}====== {normal}{turquoise}============
+
+{normal}{yellow}LAST CALL  @LASTON@
+{normal}{white}CALLS      @CALLS@
+{normal}{pink}POSTS      @POSTS@
+{normal}{turquoise}NEW MAIL   @NEWMAIL@
+
+{normal}{blue}NODE @NODE@ VIA @VIA@ - @ONLINE@ ON DECK
+{reset}

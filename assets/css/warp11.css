@@ -1,0 +1,35 @@
+/* warp11.net design tokens, from the brand kit (warp11.css). The site always uses a black background. */
+@font-face { font-family: "Antonio"; font-weight: 400; font-display: swap; src: url("../fonts/antonio-400.woff2") format("woff2"); }
+@font-face { font-family: "Antonio"; font-weight: 700; font-display: swap; src: url("../fonts/antonio-700.woff2") format("woff2"); }
+@font-face { font-family: "W11 Mono"; font-weight: 400; font-display: swap; src: url("../fonts/saucecodepro-400.woff2") format("woff2"); }
+@font-face { font-family: "W11 Mono"; font-weight: 700; font-display: swap; src: url("../fonts/saucecodepro-700.woff2") format("woff2"); }
+
+:root {
+  color-scheme: dark;
+  --w11-space: #000000;      /* background: always true black */
+  --w11-tangerine: #ff9c40;  /* primary: the WARP block, main buttons */
+  --w11-peach: #ffb27a;
+  --w11-sand: #ffd7a8;       /* headings on black */
+  --w11-orchid: #c98fd6;     /* the 11 block, secondary buttons */
+  --w11-periwinkle: #9a9cff; /* status text */
+  --w11-sky: #8ec8ff;        /* the .NET block, links */
+  --w11-brick: #e0634f;      /* alerts, errors, "hang up" */
+  --w11-ink: #f5ecdf;        /* body text on black */
+  --w11-muted: #9d927f;      /* secondary text */
+  --w11-panel: #0d0b09;      /* a very dark panel, for the screen frame */
+  --w11-line: #2a251f;       /* hairlines on black */
+
+  --w11-display: "Antonio", "Arial Narrow", sans-serif;
+  --w11-mono: "W11 Mono", "Source Code Pro", "SauceCodePro Nerd Font Mono", ui-monospace, monospace;
+  --w11-gap: 4px;
+}
+
+/* A console block: black condensed caps, right-aligned and low, on a colour block. */
+.w11-block {
+  display: inline-flex; align-items: flex-end; justify-content: flex-end;
+  min-height: 2.25em; padding: 0 .9em .25em; background: var(--w11-tangerine); color: #000;
+  font: 700 1rem/1 var(--w11-display); text-transform: uppercase; letter-spacing: .04em;
+}
+.w11-block.round-l { border-radius: 999px 0 0 999px; }
+.w11-block.round-r { border-radius: 0 999px 999px 0; }
+.w11-block.round   { border-radius: 999px; }

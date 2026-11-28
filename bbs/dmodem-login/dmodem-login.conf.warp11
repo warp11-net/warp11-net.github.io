@@ -1,0 +1,12 @@
+; warp11.net: the words and the banner of dmodem-login.
+; Merge these lines into the [general] section of dmodem-login.conf.
+; Copy banner.ans to /etc/asterisk/dmodem-login.banner. Refer to docs/bbs-integration.md.
+
+[general]
+banner_file = /etc/asterisk/dmodem-login.banner
+connect_message = "\r\n  SUBSPACE LINK ESTABLISHED - {connection}\r\n"
+login_prompt = "\r\n  AUTHENTICATE > "
+password_prompt = "  PASSCODE > "
+welcome = "\r\n  WELCOME ABOARD, {user}. {date} {time}.\r\n"
+goodbye = "\r\n  HANG UP ANY TIME. NO HARD FEELINGS.\r\n"
+time_warning_message = "\r\n\r\n  *** {time_left} MINUTE(S) OF WARP REMAIN ***\r\n"
