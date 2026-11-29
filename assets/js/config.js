@@ -11,7 +11,10 @@ window.WARP11 = {
   sshPort: 22,
 
   // The dial-in number of the modem lines, as callers dial it. null shows "Number to be announced".
-  dial: null,
+  dial: "+1-858-339-9277",
+
+  // The same number in letters, shown next to the digits. null shows only the digits.
+  dialWords: "+1-858-3EX-WARP",
 
   // The HTTP API of the BBS ([http] in bbs.conf). Its "cors" setting must be this site's origin.
   api: "https://bbs.warp11.net/api/v1",

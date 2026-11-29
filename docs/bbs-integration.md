@@ -34,7 +34,8 @@ All the settings are in `assets/js/config.js`.
 | `host` | `bbs.warp11.net` | The host name in the telnet, SSH, Gopher, Gemini and finger commands |
 | `telnetPort` | `23` | The telnet port. The command shows the port only when it is not 23 |
 | `sshPort` | `22` | The SSH port. The command shows `-p` only when it is not 22 |
-| `dial` | `null` | The dial-in number. `null` shows "Number to be announced" and disables the copy button |
+| `dial` | `+1-858-339-9277` | The dial-in number. The copy button copies it. `null` shows "Number to be announced" and disables the copy button |
+| `dialWords` | `+1-858-3EX-WARP` | The same number in letters, shown after the digits. `null` shows only the digits |
 | `api` | `https://bbs.warp11.net/api/v1` | The base URL of the HTTP API of the BBS |
 | `terminal` | `https://bbs.warp11.net/terminal` | The web terminal of the BBS. `null` removes the web route and its buttons |
 | `refreshSeconds` | `60` | The time between two status requests |

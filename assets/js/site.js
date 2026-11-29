@@ -38,7 +38,8 @@
     var tp = cfg.telnetPort && cfg.telnetPort !== 23 ? " " + cfg.telnetPort : "";
     var sp = cfg.sshPort && cfg.sshPort !== 22 ? " -p " + cfg.sshPort : "";
     return {
-      dial: cfg.dial || "Number to be announced",
+      dial: cfg.dial || "",
+      dialShow: cfg.dial ? cfg.dial + (cfg.dialWords ? " · " + cfg.dialWords : "") : "Number to be announced",
       telnet: "telnet " + h + tp,
       ssh: "ssh" + sp + " new@" + h,
       terminal: cfg.terminal || "",
