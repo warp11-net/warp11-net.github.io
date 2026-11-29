@@ -36,6 +36,8 @@ All the settings are in `assets/js/config.js`.
 | `sshPort` | `22` | The SSH port. The command shows `-p` only when it is not 22 |
 | `dial` | `+1-858-339-9277` | The dial-in number. The copy button copies it. `null` shows "Number to be announced" and disables the copy button |
 | `dialWords` | `+1-858-3EX-WARP` | The same number in letters, shown after the digits. `null` shows only the digits |
+| `backup` | `+1-424-439-9277` | The backup dial-in number, shown under the main number. `null` hides the backup line |
+| `backupWords` | `+1-424-HEY-WARP` | The backup number in letters. `null` shows only the digits |
 | `api` | `https://bbs.warp11.net/api/v1` | The base URL of the HTTP API of the BBS |
 | `terminal` | `https://bbs.warp11.net/terminal` | The web terminal of the BBS. `null` removes the web route and its buttons |
 | `refreshSeconds` | `60` | The time between two status requests |

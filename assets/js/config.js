@@ -16,6 +16,10 @@ window.WARP11 = {
   // The same number in letters, shown next to the digits. null shows only the digits.
   dialWords: "+1-858-3EX-WARP",
 
+  // The backup dial-in number, and the same number in letters. null hides the backup line.
+  backup: "+1-424-439-9277",
+  backupWords: "+1-424-HEY-WARP",
+
   // The HTTP API of the BBS ([http] in bbs.conf). Its "cors" setting must be this site's origin.
   api: "https://bbs.warp11.net/api/v1",
 

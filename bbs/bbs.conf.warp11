@@ -4,8 +4,8 @@
 [general]
 name = warp11.net
 location = Unexplored cyberspace
-; the dial-in number (shown by @PHONE@)
-phone = "+1-858-339-9277 (+1-858-3EX-WARP), V.92"
+; the dial-in numbers (shown by @PHONE@)
+phone = "+1-858-339-9277 (+1-858-3EX-WARP), backup +1-424-439-9277 (+1-424-HEY-WARP)"
 addresses = "telnet bbs.warp11.net, ssh new@bbs.warp11.net, https://warp11.net/"
 ; the screens of this repository: logon, newuser, welcome, goodbye
 screens_dir = /etc/bbs/screens

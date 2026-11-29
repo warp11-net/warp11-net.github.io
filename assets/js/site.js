@@ -40,6 +40,7 @@
     return {
       dial: cfg.dial || "",
       dialShow: cfg.dial ? cfg.dial + (cfg.dialWords ? " · " + cfg.dialWords : "") : "Number to be announced",
+      backupShow: cfg.backup ? cfg.backup + (cfg.backupWords ? " · " + cfg.backupWords : "") : "",
       telnet: "telnet " + h + tp,
       ssh: "ssh" + sp + " new@" + h,
       terminal: cfg.terminal || "",
@@ -69,6 +70,8 @@
         el.remove();
       }
     });
+    var backup = $("[data-backup]");
+    if (backup && !cfg.backup) backup.hidden = true;
     var dial = $("[data-copy='dial']");
     if (dial && !cfg.dial) {
       dial.disabled = true;
