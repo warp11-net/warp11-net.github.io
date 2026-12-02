@@ -15,7 +15,7 @@ This document tells how the website operates with the D-Modem BBS
 | `assets/js/config.js` | The settings of the site (section 2) |
 | `assets/js/site.js` | The connection details, the copy buttons and the live status panel |
 | `assets/fonts/` | Antonio and Sauce Code Pro, as WOFF2 subsets, with their licences (OFL 1.1) |
-| `assets/img/` | The logos, the square mark, the favicon and the social preview |
+| `assets/img/` | The logos, the square mark, the favicon, the social preview and the "Powered by D-Modem" button |
 | `bbs/screens/` | The screens for the BBS (section 4) |
 | `bbs/bbs.conf.warp11` | The parts of `bbs.conf` that the website needs (section 3) |
 | `bbs/dmodem-login/` | The banner and the words for dmodem-login (section 5) |
@@ -223,7 +223,9 @@ Obey the rules of the brand guide on all pages and screens:
 
 - Use a true black background.
 - Put black text on a colour block. Do not put black text on black.
-- Credit the stack with the line "Powered by D-Modem" in plain text.
-  Do not put the D-Modem logo next to the warp11.net logo.
+- Credit the stack with the "Powered by D-Modem" 88x31 button from
+  [D-Modem/brand](https://github.com/D-Modem/brand/blob/main/docs/buttons.md),
+  in the footer. Copy the button file to this site. Do not link to it on
+  GitHub. Do not put the D-Modem logo next to the warp11.net logo.
 - Do not use the delta insignia, show names, copied LCARS layouts or
   ship shapes.

@@ -150,6 +150,8 @@ a.w11-block:hover, button.w11-block:hover { filter: brightness(1.12); color: #00
 .powered { margin: 0 0 0 auto; font-size: .85rem; }
 .powered a { color: var(--w11-muted); }
 .powered a:hover { color: var(--w11-ink); }
+.powered img { display: block; width: 88px; height: 31px; image-rendering: pixelated; }
+.powered a:hover img { filter: brightness(1.15); }
 
 /* Small screens */
 @media (max-width: 900px) {
