@@ -1,6 +1,6 @@
 /*
  * warp11.net site settings. Change these values when the BBS moves.
- * Refer to docs/bbs-integration.md for each value.
+ * Refer to docs/bbs-integration.md in the private warp11-net/config repository for each value.
  */
 window.WARP11 = {
   // The host name of the BBS. Telnet, SSH, Gopher, Gemini and finger use it.
