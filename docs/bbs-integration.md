@@ -16,10 +16,9 @@ This document tells how the website operates with the D-Modem BBS
 | `assets/js/site.js` | The connection details, the copy buttons and the live status panel |
 | `assets/fonts/` | Antonio and Sauce Code Pro, as WOFF2 subsets, with their licences (OFL 1.1) |
 | `assets/img/` | The logos, the square mark, the favicon, the social preview and the "Powered by D-Modem" button |
-| `bbs/screens/` | The screens for the BBS (section 4) |
-| `bbs/bbs.conf.warp11` | The parts of `bbs.conf` that the website needs (section 3) |
-| `bbs/dmodem-login/` | The banner and the words for dmodem-login (section 5) |
-| `tools/screens.py` | The script that makes the screens and the logon screen of the page (section 6) |
+
+The BBS screens, the dmodem-login files, the sample `bbs.conf` and the
+screen script are in the private repository warp11-net/config.
 
 The images and fonts come from the warp11.net brand kit. Do not change
 the colours or the logo here. Change them in the brand kit, then copy
@@ -78,7 +77,7 @@ cors = https://warp11.net
   token. This is the default.
 - `cors` accepts one origin only. Do not use `*`.
 
-`bbs/bbs.conf.warp11` has a full example, with the BBS behind a reverse
+`bbs/bbs.conf.warp11` in warp11-net/config has a full example, with the BBS behind a reverse
 proxy that has the TLS certificate.
 
 ### 3.3 Test
@@ -104,90 +103,15 @@ panel shows them to all visitors. If you do not want this, set
 `anonymous = no` in `[http]`. Then the panel shows `NO CARRIER`. Remove
 the panel from `index.html` if you do this permanently.
 
-## 4. BBS screens
+## 4. Logon screen
 
-`bbs/screens/` has four screens. The BBS shows each screen
-automatically:
+The page shows the BBS logon screen as an SVG, between the comments
+`<!-- logon:begin -->` and `<!-- logon:end -->` in `index.html`. Do not
+edit it by hand. The BBS screens and the script that makes this SVG are
+in the private repository warp11-net/config. Its file
+`docs/screens.md` tells how to make the SVG again.
 
-| Screen | When the BBS shows it |
-| --- | --- |
-| `logon` | When a caller connects, before the name prompt |
-| `newuser` | Before the questions for a new caller |
-| `welcome` | After a login, before the message of the day |
-| `goodbye` | When a caller logs off |
-
-Each screen has three files. The BBS sends each terminal the first file
-that the terminal can show:
-
-| File | Format | For |
-| --- | --- | --- |
-| `NAME.ans` | ANSI art, CP437, 16 colours, with a SAUCE record | ANSI terminals (SyncTERM, NetRunner, the web terminal) |
-| `NAME.asc` | ASCII text with colour tags | All other text terminals |
-| `NAME.3270` | Text with 3270 colour tags | TN3270 clients |
-
-The screens use @-codes, for example `@USER@`, `@NODE@` and `@NEWMAIL@`.
-The BBS replaces each code when it shows the screen. In the `.ans` files,
-each code has a fixed width (for example `@USER:24@`). Thus, the art
-keeps its shape for all names.
-
-The logon screen leaves rows 23 and 24 empty, for the name prompt of the
-BBS.
-
-To install the screens:
-
-1. Copy the files to the BBS computer:
-
-   ```sh
-   sudo mkdir -p /etc/bbs/screens
-   sudo cp bbs/screens/* /etc/bbs/screens/
-   ```
-
-2. Set `screens_dir = /etc/bbs/screens` in the `[general]` section of
-   `bbs.conf`.
-3. Optional: copy the `[strings]` section of `bbs/bbs.conf.warp11`. It
-   changes the name prompt to `AUTHENTICATE >`.
-
-The BBS reads a screen each time that it shows it. You do not have to
-restart the BBS.
-
-The website also serves these files. Thus, a sysop can get them with
-`curl`, for example
-`curl -O https://warp11.net/bbs/screens/logon.ans`.
-
-## 5. dmodem-login
-
-Modem callers can see dmodem-login before the BBS. `bbs/dmodem-login/`
-has its words and its banner:
-
-- `banner.ans` is the logon art without @-codes. dmodem-login sends it
-  as it is (CP437).
-- `dmodem-login.conf.warp11` has the prompts, the connect message and
-  the goodbye line.
-
-To install them:
-
-1. Copy `banner.ans` to `/etc/asterisk/dmodem-login.banner`.
-2. Merge the lines of `dmodem-login.conf.warp11` into the `[general]`
-   section of `dmodem-login.conf`.
-
-## 6. Make the screens again
-
-`tools/screens.py` makes all the files in `bbs/screens/`, the file
-`bbs/dmodem-login/banner.ans`, and the logon screen in `index.html`.
-The logon screen of the page is an SVG between the comments
-`<!-- logon:begin -->` and `<!-- logon:end -->`. Do not edit it by hand.
-
-The script uses only the Python standard library. Run it from the root
-of the repository:
-
-```sh
-python3 tools/screens.py
-```
-
-Then commit all the changed files. The web page and the BBS then show
-the same screen.
-
-## 7. Fonts
+## 5. Fonts
 
 The fonts in `assets/fonts/` are subsets of the TTF files in the brand
 kit. They have Latin text, punctuation, arrows and the block and box
@@ -199,7 +123,7 @@ Both fonts use the SIL Open Font License 1.1. The licences are
 Sauce Code Pro is the Nerd Fonts build of Source Code Pro. The site
 names it "W11 Mono", because the licence reserves the name "Source".
 
-## 8. Preview and deployment
+## 6. Preview and deployment
 
 To see the site on your computer, run this command from the root of the
 repository, then open <http://localhost:8000/>:
@@ -217,7 +141,7 @@ To use the domain `warp11.net`:
 2. Add the DNS records that GitHub Pages tells you to add.
 3. Set "Enforce HTTPS".
 
-## 9. Brand rules
+## 7. Brand rules
 
 Obey the rules of the brand guide on all pages and screens:
 
