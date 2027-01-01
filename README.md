@@ -3,6 +3,7 @@
 # warp11.net
 
 [![powered by D-Modem](https://raw.githubusercontent.com/D-Modem/brand/main/badges/powered-by-d-modem.svg)](https://github.com/D-Modem/D-Modem)
+[![maintained by Neo-Desktop](https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg)](https://github.com/Neo-Desktop)
 
 This repository is the website of warp11.net, <https://warp11.net/>. warp11.net is a non-commercial, 90s-style BBS and dial-up ISP. It is the first public deployment of the D-Modem BBS stack.
 
